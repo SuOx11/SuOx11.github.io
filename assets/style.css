@@ -1177,6 +1177,17 @@ html[data-theme="light"] .icon-moon {
   transform: translate(2px, -2px);
 }
 
+/* Non-interactive label used when a project has no public repository yet. */
+.project-link--static {
+  color: var(--text-muted, #6b7280);
+  font-weight: 600;
+  cursor: default;
+}
+
+.project-link--static:hover {
+  color: var(--text-muted, #6b7280);
+}
+
 /* --------------------------------------------------------------------------
    9. Network analysis
    -------------------------------------------------------------------------- */
@@ -1491,6 +1502,29 @@ html[data-theme="light"] .icon-moon {
   align-items: center;
 }
 
+/* Contact section: the heading on the left, the short pitch and the call to
+   action on the right, so the card is filled instead of leaving half of it
+   empty. */
+.contact-grid--single {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+}
+
+.contact-aside {
+  display: grid;
+  gap: 1.6rem;
+  justify-items: start;
+  align-content: center;
+}
+
+.contact-aside p {
+  margin: 0;
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.75;
+}
+
 .contact-copy h2 {
   max-width: 19ch;
   margin-bottom: 1rem;
@@ -1710,7 +1744,8 @@ html.reveal-ready .reveal.is-visible {
 
   .about-grid,
   .network-grid,
-  .contact-grid {
+  .contact-grid,
+  .contact-grid--single {
     grid-template-columns: 1fr;
   }
 

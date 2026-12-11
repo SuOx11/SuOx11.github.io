@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    Your Name - portfolio stylesheet
    CSI205TC Networking and Distributed Computing, Question 2
    No frameworks, no external fonts, no remote assets.
@@ -1131,6 +1131,16 @@ html[data-theme="light"] .icon-moon {
   line-height: 1.7;
 }
 
+.project-stat {
+  margin: 0.7rem 0 0.9rem;
+  padding-left: 0.65rem;
+  border-left: 2px solid var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.79rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
 .tag-list {
   display: flex;
   flex-wrap: wrap;
@@ -1999,3 +2009,4 @@ html.reveal-ready .reveal.is-visible {
     color: #000;
   }
 }
+

@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO: replace -->
   <title>SuOx11 | Data Science Student at XJTLU</title>
   <meta name="description" content="Portfolio of SuOx11, a data science and big data technology student at Xi'an Jiaotong-Liverpool University, with projects in networking, distributed systems, and data engineering.">
   <meta name="author" content="SuOx11">
@@ -18,7 +17,6 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <!-- TODO: replace -->
       <a class="brand" href="#home" aria-label="SuOx11 - back to top">
         <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
           <path d="M10 16l14 9 14-9M10 26l14 9 14-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -76,10 +74,8 @@
           <div class="hero-copy reveal">
             <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Data science student at XJTLU</p>
 
-            <!-- TODO: replace -->
             <h1 id="hero-title">SuOx11<span class="hero-dot" aria-hidden="true">.</span></h1>
 
-            <!-- TODO: replace -->
             <p class="hero-tagline">I build reliable systems from packets to predictions.</p>
 
             <p class="hero-intro">
@@ -166,13 +162,11 @@
 
         <div class="about-grid">
           <div class="about-copy reveal">
-            <!-- TODO: replace -->
             <p class="lead">
               I am a data science and big data technology student at Xi'an Jiaotong-Liverpool University (XJTLU),
               currently building a foundation across statistics, distributed systems, and
               data-intensive computing.
             </p>
-            <!-- TODO: replace -->
             <p>
               My coursework has taken me from socket-level video streaming to
               distributed word counting and machine learning with Spark. Along the way
@@ -327,6 +321,8 @@
                 low-latency UDP delivery, including packet loss, ordering, and
                 playable video behaviour under both transports.
               </p>
+              <p class="project-stat">25 FPS &middot; 0% frame loss on paced loopback
+                (TCP and UDP)</p>
               <ul class="tag-list" aria-label="Technologies used">
                 <li>Python</li>
                 <li>TCP/UDP</li>
@@ -365,10 +361,11 @@
               </div>
               <h3>Word Counting with Hadoop &amp; Spark</h3>
               <p>
-                A side-by-side MapReduce implementation of word frequency counting,
-                exploring how the same problem is expressed and executed across Hadoop
-                and Spark clusters.
+                A side-by-side word-count implementation that compares Hadoop MapReduce
+                with Apache Spark RDDs and DataFrames in a local-mode environment.
               </p>
+              <p class="project-stat">20 MB corpus &middot; Hadoop 5.63 s &middot; Spark RDD 22.47 s &middot;
+                DataFrame 10.07 s</p>
               <ul class="tag-list" aria-label="Technologies used">
                 <li>Hadoop</li>
                 <li>Spark</li>
@@ -410,10 +407,11 @@
               </div>
               <h3>Spark MLlib Classification</h3>
               <p>
-                A classification workflow built with Spark MLlib: feature preparation,
-                model training, evaluation, and a short analysis of the trade-offs
-                between accuracy and distributed training cost.
+                A Spark MLlib classifier on the UCI Adult census data: feature
+                preparation, training, threshold tuning and an analysis of the errors.
               </p>
+              <p class="project-stat">48,842 rows &middot; test ROC-AUC 0.9061 &middot;
+                accuracy 83.67%</p>
               <ul class="tag-list" aria-label="Technologies used">
                 <li>Spark MLlib</li>
                 <li>PySpark</li>
@@ -435,9 +433,9 @@
           <p class="section-kicker"><span class="section-index">04</span>Network analysis</p>
           <h2 id="network-title">Following a packet from DNS to HTTP/2</h2>
           <p class="section-lead">
-            Evidence from Question 2 of CSI205TC. The workflow and measurement tool
-            are ready; the observations below are waiting for real ping, traceroute,
-            and TLS data after deployment.
+            This section presents the network measurements collected after deploying
+            the website, including DNS resolution, ICMP latency, traceroute, and TLS
+            negotiation.
           </p>
         </div>
 
@@ -497,7 +495,7 @@
 
             <div class="table-wrap">
               <table>
-                <caption class="visually-hidden">Network analysis evidence placeholders</caption>
+                <caption class="visually-hidden">Network analysis results</caption>
                 <thead>
                   <tr>
                     <th scope="col">Check</th>
@@ -517,7 +515,8 @@
                   <tr>
                     <th scope="row">Traceroute</th>
                     <td>18 hops over IPv6: campus (2001:250:500f::/48) &rarr;
-                      CERNET2 (2001:da8::/32) &rarr; GitHub edge (2606:50c0:8003::153)</td>
+                      national research network (2001:da8::/32) &rarr; GitHub edge
+                      (2606:50c0:8003::153)</td>
                   </tr>
                   <tr>
                     <th scope="row">TLS and HTTP/2</th>
@@ -534,7 +533,7 @@
                 <span class="output-slot-meta">18 hops</span>
               </div>
               <pre> 1  2001:250:500f:45a::1        5 ms   campus
- 5  2001:da8:a3:a051::a017:1   19 ms   CERNET2
+ 5  2001:da8:a3:a051::a017:1   19 ms   national network
 13  2001:252:0:2::101          41 ms
 18  2606:50c0:8003::153       195 ms   GitHub edge</pre>
             </div>
